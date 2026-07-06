@@ -1,0 +1,1 @@
+# taichi_school_kaisetu
